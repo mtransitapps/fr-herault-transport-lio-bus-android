@@ -1,6 +1,6 @@
 {
     "agency_id": "134",
-    "agency_name": ".liO 34",
+    "agency_name": "Herault Transport",
     "target_route_type_id": 3,
     "default_color": "CB1C27",
     "default_color_comment": "RED (from website)",
@@ -10,8 +10,18 @@
     "to_lower_upper_case_words": true,
     "to_lower_upper_case_words_min_pct": 0.01,
     "ignore_upper_case_words": [
+        "APEAI",
+        "CES",
+        "ESMA",
+        "JM",
         "RD",
         "RP",
-        "SNCF"
+        "SNCF",
+        "TW",
+        "TW1",
+        "TW2",
+        "TW3",
+        "TW4",
+        "TW5"
     ]
 }
